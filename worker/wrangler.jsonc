@@ -51,7 +51,10 @@
         "VECTOR_MODE": "d1",
         "EMBED_MODEL": "@cf/baai/bge-small-en-v1.5",
         "MAX_CHUNKS_PER_PAGE": "8"
-      }
+      },
+      "ratelimits": [
+        { "name": "LIMITER", "namespace_id": "1001", "simple": { "limit": 300, "period": 60 } }
+      ]
     }
   }
 }
